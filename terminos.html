@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+      } catch {}
+    </script>
+    <title>Términos de Uso y Aviso Legal — Domux</title>
+    <meta
+      name="description"
+      content="Condiciones generales de uso de Domux, aviso legal LSSI-CE / DSA, responsabilidad de copias de seguridad locales y exención de asesoramiento fiscal."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/domux-logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/domux-web.css" />
+    <script type="module" src="scripts/domux-web.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-logo" href="index.html">
+          <img src="assets/domux-logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">Domux</span>
+        </a>
+
+        <div class="header-right">
+          <button
+            class="theme-toggle-btn"
+            type="button"
+            data-theme-toggle
+            aria-label="Cambiar apariencia entre tema claro y oscuro"
+          >
+            <span class="icon-to-dark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+              <span class="sr-only">Cambiar a tema oscuro</span>
+            </span>
+            <span class="icon-to-light">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <span class="sr-only">Cambiar a tema claro</span>
+            </span>
+          </button>
+
+          <nav class="site-nav" aria-label="Navegación principal">
+            <button
+              class="menu-button"
+              type="button"
+              popovertarget="site-menu"
+              popovertargetaction="toggle"
+              aria-controls="site-menu"
+            >
+              <span>Menú</span>
+            </button>
+
+            <ul id="site-menu" class="site-menu" popover="auto">
+              <li><a href="index.html">Inicio</a></li>
+              <li><a href="privacidad.html">Privacidad</a></li>
+              <li><a href="soporte.html">Soporte</a></li>
+              <li><a href="terminos.html" aria-current="page">Términos</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="legal-hero">
+        <div class="container">
+          <span class="eyebrow">LSSI-CE · Reglamento DSA UE · Condiciones de Servicio</span>
+          <h1>Términos de Uso y Aviso Legal</h1>
+          <p class="legal-meta">Última actualización: noviembre de 2026</p>
+        </div>
+      </div>
+
+      <div class="container legal-layout">
+        <aside class="toc-card" aria-label="Índice de términos">
+          <h2>Secciones</h2>
+          <ul>
+            <li><a href="#titular">1. Titular e identificación</a></li>
+            <li><a href="#objeto">2. Objeto de la aplicación</a></li>
+            <li><a href="#exencion-fiscal">3. Exención fiscal</a></li>
+            <li><a href="#backup">4. Copias de seguridad</a></li>
+            <li><a href="#propiedad">5. Propiedad intelectual</a></li>
+            <li><a href="#legislacion">6. Ley y jurisdicción</a></li>
+          </ul>
+        </aside>
+
+        <article class="prose">
+          <section id="titular">
+            <h2>1. Datos identificativos del titular</h2>
+            <p>
+              En cumplimiento de la Ley 34/2002 (LSSI-CE) y del Reglamento (UE) 2022/2065 de Servicios Digitales (DSA):
+            </p>
+            <ul>
+              <li><strong>Titular:</strong> [Completar antes de publicar: Nombre completo o Razón Social]</li>
+              <li><strong>NIF / CIF:</strong> [Completar antes de publicar]</li>
+              <li><strong>Dirección física:</strong> [Completar domicilio en España/UE]</li>
+              <li><strong>Correo de contacto:</strong> <a href="mailto:soporte@domux.app">soporte@domux.app</a> · <strong>Teléfono:</strong> [Completar antes de publicar]</li>
+            </ul>
+          </section>
+
+          <section id="objeto">
+            <h2>2. Objeto y licencia de uso</h2>
+            <p>
+              Domux es una herramienta de software destinada a ayudar a propietarios y arrendadores a organizar sus inmuebles, contratos de arrendamiento, recibos, incidencias de mantenimiento, gastos e información fiscal preparatoria. Se concede al usuario una licencia personal, no exclusiva e intransferible para utilizar la aplicación en dispositivos compatibles descargados desde canales oficiales (Google Play Store y Apple App Store).
+            </p>
+          </section>
+
+          <section id="exencion-fiscal">
+            <h2>3. Exención de asesoramiento fiscal, contable o jurídico</h2>
+            <div class="notice-box">
+              Domux realiza cálculos orientativos basados en criterios generales de la normativa española del IRPF (como el cálculo del 3% de amortización sobre el mayor entre el valor de adquisición de la construcción y el valor catastral de la construcción).
+            </div>
+            <p>
+              La aplicación y sus informes PDF <strong>no constituyen asesoramiento fiscal, contable ni jurídico vinculante</strong> y no sustituyen el criterio de un asesor fiscal colegiado ni las autoliquidaciones oficiales de la Agencia Estatal de Administración Tributaria (AEAT). El usuario es el único responsable de verificar la exactitud de las cifras antes de presentar cualquier declaración tributaria o aplicar reducciones especiales (por ejemplo, reducciones por vivienda habitual o zonas tensionadas).
+            </p>
+          </section>
+
+          <section id="backup">
+            <h2>4. Responsabilidad sobre copias de seguridad locales</h2>
+            <p>
+              En la modalidad de almacenamiento local en dispositivo, la conservación a largo plazo de los datos depende de la integridad física del terminal y de que el usuario realice exportaciones periódicas mediante la función integrada <em>Exportar Backup (.json)</em>. Domux no puede recuperar información eliminada tras un borrado manual, pérdida del teléfono o desinstalación de la app si no existe una copia de seguridad previa guardada por el usuario.
+            </p>
+          </section>
+
+          <section id="propiedad">
+            <h2>5. Propiedad intelectual e industrial</h2>
+            <p>
+              El código fuente, el diseño visual, la marca Domux, los logotipos y los textos informativos pertenecen a su titular. Todos los datos patrimoniales, contratos e informes introducidos o generados por el usuario pertenecen íntegra y exclusivamente al propio usuario.
+            </p>
+          </section>
+
+          <section id="legislacion">
+            <h2>6. Modificaciones, legislación aplicable y fuero</h2>
+            <p>
+              El titular podrá actualizar estos términos para reflejar mejoras técnicas o la futura incorporación opcional de servicios en la nube (Fase 2). Las presentes condiciones se rigen por la legislación española y de la Unión Europea. Para cualquier controversia, las partes se someterán a los juzgados y tribunales competentes conforme a la normativa vigente de consumidores y usuarios.
+            </p>
+          </section>
+        </article>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong style="color: var(--ink);">Domux · Gestión Patrimonial Inmobiliaria</strong>
+          <p style="margin: 0.35rem 0 0;">Consultas legales: <a href="mailto:soporte@domux.app">soporte@domux.app</a></p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces legales">
+          <a href="index.html">Inicio</a>
+          <a href="privacidad.html">Política de Privacidad</a>
+          <a href="soporte.html">Soporte</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

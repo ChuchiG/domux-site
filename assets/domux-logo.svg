@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 28 28" fill="none">
+  <defs>
+    <linearGradient id="domuxGrad" x1="0" y1="0" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0E8A68" />
+      <stop offset="100%" stop-color="#064E3B" />
+    </linearGradient>
+  </defs>
+  <path
+    d="M14 3L3.5 12H7V23C7 24.1 7.9 25 9 25H19C20.1 25 21 24.1 21 23V12H24.5L14 3Z"
+    stroke="url(#domuxGrad)"
+    stroke-width="2.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M19 5.5V9"
+    stroke="#075E46"
+    stroke-width="2.2"
+    stroke-linecap="round"
+  />
+</svg>

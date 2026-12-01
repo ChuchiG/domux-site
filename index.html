@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        const s = localStorage.getItem('color-scheme');
+        if (s === 'light' || s === 'dark') {
+          document.querySelector('meta[name="color-scheme"]').content = s;
+        }
+      } catch {}
+    </script>
+    <title>Domux — Gestión Patrimonial y Fiscal Inmobiliaria para Propietarios</title>
+    <meta
+      name="description"
+      content="Controla tus inmuebles en alquiler, inquilinos, fianzas autonómicas, amortización del 3% IRPF y flujo de caja real desde tu móvil. Privacidad local con backup exportable."
+    />
+    <link rel="icon" type="image/svg+xml" href="assets/domux-logo.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/domux-web.css" />
+    <script type="module" src="scripts/domux-web.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="site-logo" href="index.html">
+          <img src="assets/domux-logo.svg" alt="" width="28" height="28" />
+          <span class="brand-name">Domux</span>
+        </a>
+
+        <div class="header-right">
+          <button
+            class="theme-toggle-btn"
+            type="button"
+            data-theme-toggle
+            aria-label="Cambiar apariencia entre tema claro y oscuro"
+          >
+            <span class="icon-to-dark">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z" />
+              </svg>
+              <span class="sr-only">Cambiar a tema oscuro</span>
+            </span>
+            <span class="icon-to-light">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="12" cy="12" r="4" />
+                <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+              </svg>
+              <span class="sr-only">Cambiar a tema claro</span>
+            </span>
+          </button>
+
+          <nav class="site-nav" aria-label="Navegación principal">
+            <button
+              class="menu-button"
+              type="button"
+              popovertarget="site-menu"
+              popovertargetaction="toggle"
+              aria-controls="site-menu"
+            >
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <line x1="4" x2="20" y1="7" y2="7" />
+                <line x1="4" x2="20" y1="12" y2="12" />
+                <line x1="4" x2="20" y1="17" y2="17" />
+              </svg>
+              <span>Menú</span>
+            </button>
+
+            <ul id="site-menu" class="site-menu" popover="auto">
+              <li><a href="index.html" aria-current="page">Inicio</a></li>
+              <li><a href="privacidad.html">Privacidad</a></li>
+              <li><a href="soporte.html">Soporte</a></li>
+              <li><a href="terminos.html">Términos</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <span class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Normativa española · IRPF, fianzas e IBI
+            </span>
+            <h1>Gestión patrimonial y fiscal inmobiliaria en tu bolsillo.</h1>
+            <p class="hero-lead">
+              Domux ordena tus pisos, locales, contratos, recibos e incidencias con cálculo automático de amortización al 3% y flujo de caja real. En esta primera versión arranca completamente limpia (sin datos de prueba) y guarda toda tu cartera en tu propio dispositivo, 100% offline.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn-primary" href="https://github.com/ChuchiG/domux-site/releases/download/v1.0.0/domux-v1.0.apk">Descargar APK Android (v1.0)</a>
+              <a class="btn-secondary" href="#planes">Ver versión gratuita y nube</a>
+              <a class="btn-secondary" href="soporte.html">Centro de soporte</a>
+            </div>
+
+            <div class="store-badges" aria-label="Disponibilidad en tiendas móviles">
+              <div class="store-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <polygon points="6 3 20 12 6 21 6 3" />
+                </svg>
+                <span><strong>Android APK</strong> · Instalación directa (0 datos mock)</span>
+              </div>
+              <div class="store-pill">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <rect width="14" height="20" x="5" y="2" rx="2" />
+                  <path d="M12 18h.01" />
+                </svg>
+                <span><strong>App Store</strong> · iOS / iPhone (Próximamente)</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="phone-frame" aria-label="Vista previa del panel Domux">
+            <div class="phone-top">
+              <div class="phone-brand">
+                <img src="assets/domux-logo.svg" alt="" width="22" height="22" />
+                <span>Domux · 2026</span>
+              </div>
+              <span class="status-tag">Local</span>
+            </div>
+
+            <div class="phone-kpis">
+              <div class="mini-kpi mini-kpi--accent">
+                <div class="mini-kpi-label">Cash Flow neto/mes</div>
+                <div class="mini-kpi-val tabular">+4.820 €</div>
+              </div>
+              <div class="mini-kpi">
+                <div class="mini-kpi-label">Amortización 3%</div>
+                <div class="mini-kpi-val tabular">11.240 €</div>
+              </div>
+              <div class="mini-kpi">
+                <div class="mini-kpi-label">Cobros del mes</div>
+                <div class="mini-kpi-val tabular">83,3%</div>
+              </div>
+              <div class="mini-kpi">
+                <div class="mini-kpi-label">Preaviso contratos</div>
+                <div class="mini-kpi-val tabular">45 días</div>
+              </div>
+            </div>
+
+            <div class="phone-list">
+              <div class="phone-row">
+                <div>
+                  <strong>Gran Vía 42, 3º B · Salamanca</strong>
+                  <span>Junta CyL · Depositado</span>
+                </div>
+                <span class="badge-amber">23 días</span>
+              </div>
+              <div class="phone-row">
+                <div>
+                  <strong>Fuencarral 88 · Local Madrid</strong>
+                  <span>IVA 21% + Retención IRPF 19%</span>
+                </div>
+                <span class="tabular">1.850 €/mes</span>
+              </div>
+              <div class="phone-row">
+                <div>
+                  <strong>Informe IRPF 2026 (PDF)</strong>
+                  <span>Generado offline con 1 clic</span>
+                </div>
+                <span class="status-tag">Listo</span>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="funciones">
+        <div class="container">
+          <div class="section-header">
+            <h2>Diseñado para propietarios exigentes</h2>
+            <p>
+              Sin hojas de cálculo frágiles ni métricas confusas: separamos claramente tu liquidez real de la base deducible ante Hacienda.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M3 21h18" />
+                  <path d="M5 21V7l8-4v18" />
+                  <path d="M19 21V11l-6-4" />
+                </svg>
+              </div>
+              <h3>Titularidad, catastro y comunidad</h3>
+              <p>
+                Registra persona física, gananciales (porcentaje de participación) o sociedad, referencia catastral y contactos de administrador y presidente.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6" />
+                </svg>
+              </div>
+              <h3>Amortización IRPF al 3% automática</h3>
+              <p>
+                Calcula el 3% anual sobre el mayor valor entre coste de adquisición y valor catastral de construcción, excluyendo siempre el suelo.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <path d="M14 2v6h6" />
+                </svg>
+              </div>
+              <h3>Contratos, fianzas y preaviso 45 días</h3>
+              <p>
+                Controla organismo de fianza (IVIMA, INCASÒL, Junta), régimen de IVA/retención IRPF en locales, recibos mensuales y avisos de vencimiento.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z" />
+                </svg>
+              </div>
+              <h3>Averías convertibles en gasto fiscal</h3>
+              <p>
+                Resuelve incidencias técnicas e imputa directamente la factura como reparación y conservación deducible en tu ejercicio IRPF.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <ellipse cx="12" cy="5" rx="9" ry="3" />
+                  <path d="M3 5v14a9 3 0 0 0 18 0V5" />
+                  <path d="M3 12a9 3 0 0 0 18 0" />
+                </svg>
+              </div>
+              <h3>100% en tu dispositivo + Backup</h3>
+              <p>
+                Funciona sin internet y sin servidores externos. Exporta o restaura tu cartera completa en un fichero portable cuando cambies de móvil.
+              </p>
+            </article>
+
+            <article class="card">
+              <div class="card-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                  <polyline points="7 10 12 15 17 10" />
+                  <line x1="12" x2="12" y1="15" y2="3" />
+                </svg>
+              </div>
+              <h3>Informes PDF y calendario de IBI</h3>
+              <p>
+                Genera resúmenes PDF para tu asesor fiscal directamente desde el móvil y organiza los plazos de IBI y tasas municipales.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="planes">
+        <div class="container">
+          <div class="section-header">
+            <h2>Modelo transparente: local gratis hoy, nube opcional mañana</h2>
+            <p>
+              Empezamos con almacenamiento local para que gestiones tu patrimonio con privacidad absoluta y cero costes mensuales.
+            </p>
+          </div>
+
+          <div class="plans-grid">
+            <article class="card card-accent">
+              <span class="status-tag">Disponible · Fase 1</span>
+              <h3 style="margin-top: 0.75rem;">Domux Local</h3>
+              <div class="plan-price tabular">0 € <span>/ para siempre</span></div>
+              <ul class="check-list">
+                <li>Base de datos privada almacenada íntegramente en tu móvil.</li>
+                <li>Cálculo fiscal IRPF (3%), Cash Flow real y calendario tributario.</li>
+                <li>Contratos, recibos, incidencias y bóveda documental en el dispositivo.</li>
+                <li>Generación de informes PDF offline sin conexión.</li>
+                <li>Exportación e importación completa mediante backup JSON verificable.</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <span class="badge-amber">Próximamente · Fase 2</span>
+              <h3 style="margin-top: 0.75rem;">Domux Cloud &amp; Web</h3>
+              <div class="plan-price">Suscripción <span>(carteras multi-inmueble)</span></div>
+              <ul class="check-list">
+                <li>Sincronización cifrada en la nube entre móvil, escritorio y web.</li>
+                <li>Migración directa de tu backup local sin perder historiales ni UUIDs.</li>
+                <li>Almacenamiento documental S3 con enlaces temporales seguros.</li>
+                <li>Copias automáticas diarias y acceso desde ordenador.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="waitlist-box" aria-labelledby="waitlist-heading">
+            <div>
+              <h3 id="waitlist-heading" style="margin: 0 0 0.35rem;">¿Quieres acceso anticipado a la nube y versión web?</h3>
+              <p style="margin: 0; color: var(--secondary); font-size: 0.92rem;">
+                Déjanos tu correo para avisarte cuando lancemos Domux Cloud &amp; Web. Solo usaremos tu dirección para esa notificación (sin boletines comerciales).
+              </p>
+            </div>
+            <form id="waitlist-form" class="waitlist-form" novalidate>
+              <label class="sr-only" for="waitlist-email">Correo electrónico</label>
+              <input
+                id="waitlist-email"
+                name="email"
+                type="email"
+                autocomplete="email"
+                required
+                placeholder="tu@correo.es"
+                class="field-input"
+              />
+              <button class="btn-primary" type="submit">Avisarme del lanzamiento</button>
+            </form>
+            <p id="waitlist-status" class="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq">
+        <div class="container">
+          <div class="section-header">
+            <h2 id="faq-heading">Preguntas frecuentes</h2>
+            <p>Dudas habituales sobre privacidad local, copias de seguridad y fiscalidad.</p>
+          </div>
+
+          <section class="accordion" aria-labelledby="faq-heading">
+            <details>
+              <summary>¿Dónde se guardan mis datos en esta versión?</summary>
+              <div class="faq-body">
+                <p>
+                  Todos los datos (inmuebles, contratos, recibos, gastos y documentos adjuntos) se almacenan exclusivamente en la memoria privada de la aplicación en tu teléfono. Domux no envía información patrimonial a servidores externos en el modo local.
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>¿Qué ocurre si cambio de móvil o desinstalo la app?</summary>
+              <div class="faq-body">
+                <p>
+                  Como los datos viven en tu dispositivo, debes exportar una copia de seguridad desde el botón <strong>Local → Base Local y Backup → Exportar Backup (.json)</strong> y guardarla en tu nube personal o enviártela por correo. Luego podrás restaurarla en otro teléfono en segundos.
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>¿Podré pasar mis datos locales a la versión web/nube en el futuro?</summary>
+              <div class="faq-body">
+                <p>
+                  Sí. La base local replica las mismas tablas e identificadores UUID del backend en PostgreSQL (esquema V5), por lo que tu copia de seguridad será directamente migrable cuando actives Domux Cloud.
+                </p>
+              </div>
+            </details>
+
+            <details>
+              <summary>¿El cálculo de IRPF sustituye a un asesor fiscal?</summary>
+              <div class="faq-body">
+                <p>
+                  No. Domux aplica las reglas generales españolas (3% sobre el mayor entre coste de adquisición y valor catastral de construcción, además de la clasificación de gastos deducibles) como herramienta orientativa y de ordenación documental. Revisa siempre tu declaración con un asesor o en Renta WEB.
+                </p>
+              </div>
+            </details>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <strong style="color: var(--ink);">Domux · Gestión Patrimonial Inmobiliaria</strong>
+          <p style="margin: 0.35rem 0 0;">
+            Titular: [Completar antes de publicar · Nombre/Razón social y NIF/CIF] · [Completar domicilio UE] ·
+            <a href="mailto:soporte@domux.app">soporte@domux.app</a>
+          </p>
+        </div>
+        <nav class="footer-links" aria-label="Enlaces legales">
+          <a href="privacidad.html">Política de Privacidad</a>
+          <a href="soporte.html">Soporte</a>
+          <a href="terminos.html">Términos de Uso</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
